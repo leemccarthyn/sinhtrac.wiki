@@ -1,0 +1,37 @@
+<div style="text-align: justify;" data-redactor="1"><strong>Những lưu &yacute; trong định hướng nghề nghiệp cho con<br /></strong></div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Mỗi bậc phụ huynh đều hy vọng v&agrave; mong muốn con m&igrave;nh học giỏi v&agrave; c&oacute; được một c&ocirc;ng việc tốt, ph&ugrave; hợp trong tương lai. Vậy l&agrave;m sao để c&oacute; thể định hướng cho con về nghề nghiệp một c&aacute;ch đ&uacute;ng đắn nhất để tr&aacute;nh t&igrave;nh trạng &aacute;p đặt v&agrave; bắt buộc con đi theo lộ tr&igrave;nh vạch sẵn.</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Trong b&agrave;i viết dưới đ&acirc;y,&nbsp;<a href="http://sinhtracvantay.over-blog.com/"><strong>trung t&acirc;m gi&aacute;o dục Eite Symbol</strong></a>&nbsp;sẽ chia sẻ cụ thể đến c&aacute;c bạn về Những lưu &yacute; trong định hướng nghề nghiệp cho con. Mời qu&yacute; phụ huynh c&ugrave;ng tham khảo.</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Nắm được khả năng của con</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Nhiều bậc bố mẹ trước đ&acirc;y thường ảo tưởng về năng lực của con c&aacute;i, họ cứ ngỡ con l&agrave; thi&ecirc;n t&agrave;i nhưng họ kh&ocirc;ng biết được con m&igrave;nh c&oacute; thể l&agrave;m được g&igrave; v&agrave; kh&ocirc;ng l&agrave;m được g&igrave;. Nhiều cha meh kh&ocirc;ng d&aacute;m nh&igrave;n thẳng, nh&igrave;n đ&uacute;ng v&agrave;o năng lực của con m&agrave; c&ograve;n khiến cho ch&uacute;ng cũng&nbsp; ảo tưởng về t&agrave;i năng của ch&iacute;nh bản th&acirc;n m&igrave;nh.&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1"><img src="https://i.imgur.com/9bWMUqx.jpg" alt="[IMG]" />&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1"><em>Những lưu &yacute; trong định hướng nghề nghiệp cho con</em></div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Bố mẹ cần biết khả năng thật sự của con để định hướng cho con một nghề nghiệp ph&ugrave; hợp. Vậy n&ecirc;n, h&atilde;y chấp nhận rằng con c&aacute;i ch&uacute;ng ta kh&ocirc;ng phải l&agrave; thi&ecirc;n t&agrave;i. H&atilde;y chấp nhận con ch&iacute;nh l&agrave; con m&agrave; th&ocirc;i.</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">T&igrave;m hiểu sở th&iacute;ch v&agrave; nguyện vọng của con</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Bố mẹ cũng cần biết được con m&igrave;nh th&iacute;ch g&igrave;, muốn l&agrave;m g&igrave; để định hướng cho ph&ugrave; hợp với nhu cầu x&atilde; hội. Bố mẹ đừng nghĩ rằng bạn c&oacute; nhiều kinh nghiệm hơn con c&aacute;i th&igrave; lựa chọn nghệ cho ch&uacute;ng sẽ ch&iacute;nh x&aacute;c hơn!&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Thời của bạn đ&atilde; đi qua, đến l&uacute;c bạn phải để con c&aacute;i được lựa chọn nghề nghiệp m&agrave; n&oacute; y&ecirc;u th&iacute;ch! Như vậy,th&igrave; c&aacute;c con mới thật sự c&oacute; &yacute; thức v&agrave; tr&aacute;ch nhiệm với ch&iacute;nh cuộc đời của m&igrave;nh!&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Ph&aacute;t hiện v&agrave; nu&ocirc;i dưỡng năng khiếu của trẻ</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Sinh trắc v&acirc;n tay (<a href="https://www.pinterest.com/sinhtracvantay/"><strong>https://www.pinterest.com/sinhtracvantay/</strong></a>) cho rằng trẻ c&oacute; năng khiếu ở lĩnh vực n&agrave;o th&igrave; trẻ sẽ dễ d&agrave;ng c&oacute; tiến bộ v&agrave; đạt được th&agrave;nh c&ocirc;ng ở lĩnh vực đ&oacute;. Nhưng nếu kh&ocirc;ng được ph&aacute;t hiện sớm năng khiếu đ&oacute; để bồi đắp, nu&ocirc;i dưỡng th&igrave; n&oacute; sẽ dần thui chột.&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">V&igrave; vậy, trong cuộc sống h&agrave;ng ng&agrave;y, cha mẹ h&atilde;y ch&uacute; &yacute; xem trẻ thường l&agrave;m tốt c&aacute;c c&ocirc;ng việc n&agrave;o. Hay khi theo d&otilde;i c&aacute;c bộ phim trẻ th&iacute;ch v&agrave; bắt chước nh&acirc;n vật n&agrave;o. Nhờ điều n&agrave;y, c&aacute;c bậc cha mẹ c&oacute; thể ph&aacute;t hiện ra năng khiếu v&agrave; gi&uacute;p con bồi dưỡng th&ecirc;m năng khiếu. Nếu con vẽ đẹp th&igrave; cho con học th&ecirc;m c&aacute;c lớp vẽ tranh để n&acirc;ng cao khả năng, con h&aacute;t hay c&oacute; thể cho con tham gia c&aacute;c hoạt động tại nh&agrave; văn ho&aacute;,&hellip;</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1"><img src="https://i.imgur.com/JflxZQM.jpg" alt="[IMG]" />&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1"><em>Ph&aacute;t hiện sớm những năng khiếu bẩm sinh của con</em></div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Tuyệt đồi đừng so s&aacute;nh con với người kh&aacute;c</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Trong qu&aacute; tr&igrave;nh gi&aacute;o dục v&agrave; định hướng gi&aacute;p dục, bố mẹ h&atilde;y t&ocirc;n trọng con, đừng l&agrave;m tổn thương tr&aacute;i tim trẻ bằng những ph&eacute;p so s&aacute;nh khập khiễng. Nếu bạn cho rằng, khi bạn đem con l&ecirc;n b&agrave;n c&acirc;n với một người kh&aacute;c sẽ khiến con tự &aacute;i m&agrave; cố gắng hơn th&igrave; quả l&agrave; sai lầm.&nbsp;V&igrave; vậy h&atilde;y t&ocirc;n trọng con m&igrave;nh, t&ocirc;n trọng ước mơ, sở th&iacute;ch của từng b&eacute;. Đừng v&igrave; sự kỳ vọng &iacute;ch kỷ, lớn lao của bản th&acirc;n khiến con bị tổn thương cha mẹ nh&eacute;!</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">Để kh&aacute;m ph&aacute; năng lực, t&iacute;nh c&aacute;ch của con bạn th&igrave; một c&ocirc;ng cụ hữu hiệu nhất ch&iacute;nh l&agrave; sinh trắc v&acirc;n tay. Mời bạn đến với Elite Symbol, đội ngũ tư vấn chuy&ecirc;n nghiệp, tận t&acirc;m của ch&uacute;ng t&ocirc;i sẽ chỉ cho bạn c&aacute;ch xem sinh trắc học v&acirc;n tay v&agrave; đưa ra cho bạn những lời huy&ecirc;n đ&uacute;ng đắn nhất.&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">&nbsp;</div>
+<div style="text-align: justify;" data-redactor="1">H&atilde;y t&igrave;m hiểu th&ecirc;m th&ocirc;ng tin về khoa học sinh trắc v&acirc;n tay,&nbsp;<a href="http://sinhtracvantay.over-blog.com/iq-la-gi-chi-so-iq-co-y-nghia-la-gi.html"><strong>IQ l&agrave; g&igrave;? Chỉ số IQ c&oacute; &yacute; nghĩa l&agrave; g&igrave;</strong></a>&nbsp;v&agrave; được tư vấn cụ thể, chi tiết hơn bởi chuy&ecirc;n gia của Sinh trắc học v&acirc;n tay Elite Symbol.</div>
