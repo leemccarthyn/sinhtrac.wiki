@@ -1,0 +1,33 @@
+<div style="text-align: justify;" data-redactor="1">
+<div data-redactor="1"><strong>Gi&aacute;o dục con c&aacute;i theo từng giai đoạn cụ thể nhờ sinh trắc v&acirc;n tay<br /></strong></div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Khi sinh ra, mỗi c&aacute; nh&acirc;n đều c&oacute; tiềm năng tr&iacute; tuệ v&ocirc; c&ugrave;ng tuyệt vời. Nhưng việc k&iacute;ch th&iacute;ch tiềm năng tr&iacute; tuệ th&igrave; kh&ocirc;ng phải dễ d&agrave;ng. Trong sự ph&aacute;t triển của khoa học hiện đại, sinh trắc v&acirc;n tay đ&atilde; xuất hiện gi&uacute;p bạn giải quyết mọi vấn đề n&agrave;y.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Việc Gi&aacute;o dục con c&aacute;i theo từng giai đoạn cụ thể nhờ sinh trắc v&acirc;n tay đang được nhiều bố mẹ v&ocirc; c&ugrave;ng quan t&acirc;m. Để hiểu r&otilde; hơn về nội dung n&agrave;y mời bạn c&ugrave;ng theo d&otilde;i b&agrave;i sau.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Hiện nay, c&oacute; rất nhiều c&aacute;c dịch vụ thực hiện sinh trắc học dấu v&acirc;n tay tại Việt Nam. Qua ph&acirc;n t&iacute;ch dấu v&acirc;n tay (<a href="http://sinhtracvantay.over-blog.com/cac-chung-van-tay-hiem-neu-ban-co-se-thanh-thien-tai.html"><strong>http://sinhtracvantay.over-blog.com/cac-chung-van-tay-hiem-neu-ban-co-se-thanh-thien-tai.html</strong></a>) c&oacute; thể đo&aacute;n t&iacute;nh c&aacute;ch&nbsp;của con người, những khả năng đặc biệt của mỗi bản th&acirc;n. Đặc biệt, trong mỗi người ch&uacute;ng ta đều sở hữu một chủng v&acirc;n tay&nbsp;rất đặc biệt v&agrave; những khả năng nổi bật kh&aacute;c nhau, điều n&agrave;y l&agrave;m n&ecirc;n sự kh&aacute;c biệt, sự đặc trưng của mỗi c&aacute; nh&acirc;n.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Theo c&aacute;c nh&agrave; khoa học th&igrave; muốn k&iacute;ch th&iacute;ch to&agrave;n bộ tiềm năng tr&iacute; tuệ của trẻ th&igrave; n&ecirc;n &aacute;p dụng phương ph&aacute;p gi&aacute;o dục trẻ th&ocirc;ng minh sớm. Gi&aacute;o dục đ&uacute;ng c&aacute;ch, đ&uacute;ng thời điểm l&agrave; việc khơi dậy những khả năng tiềm ẩn của trẻ trong giai đoạn v&agrave;ng để gi&uacute;p trẻ ph&aacute;t triển một c&aacute;ch tối đa c&aacute;c tố chất, từ đ&oacute; tạo bước đệm vững chắc cho những giai đoạn tiếp theo của trẻ.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1"><img src="http://i.imgur.com/mUNvKDJ.jpg" alt="[IMG]" />&nbsp;</div>
+<div data-redactor="1"><em>Xem v&acirc;n tay kh&aacute;m ph&aacute; khả năng của con c&aacute;i</em></div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Ph&acirc;n t&iacute;ch v&acirc;n tay l&agrave; ng&agrave;nh khoa học nghi&ecirc;n cứu về dấu v&acirc;n tay để ph&aacute;t hiện tiềm năng con người, bởi dấu v&acirc;n tay của ch&uacute;ng ta c&oacute; li&ecirc;n quan mật thiết đến n&atilde;o bộ, v&agrave; cho đến nay ph&acirc;n t&iacute;ch dấu v&acirc;n tay l&agrave; c&aacute;ch tốt nhất để kh&aacute;m ph&aacute; n&atilde;o bộ.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Giai đoạn quan trọng đặc biệt đầu ti&ecirc;n l&agrave; giai đoạn từ 0 &ndash; 6 tuổi, ở giai đoạn n&agrave;y n&atilde;o bộ của trẻ ph&aacute;t triển rất nhanh cả về trọng lượng lẫn cấu tr&uacute;c. L&uacute;c n&agrave;y nếu trẻ được r&egrave;n luyện v&agrave; ph&aacute;t triển tr&iacute; n&atilde;o một c&aacute;ch đ&uacute;ng đắn sẽ gi&uacute;p l&agrave;m cho c&aacute;c tế b&agrave;o n&atilde;o ph&aacute;t triển hơn, nhạy b&eacute;n hơn.&nbsp;</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Xem th&ecirc;m:&nbsp;<a href="http://sinhtracvantay.over-blog.com/chi-so-atd-la-gi-va-y-nghia-cua-no.html"><strong>c&aacute;ch đo chỉ số atd</strong></a></div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Đến giai đoạn từ 6 &ndash; 7 tuổi trẻ đ&atilde; ph&aacute;t triển gần như to&agrave;n bộ tr&iacute; n&atilde;o. Thời điểm n&agrave;y cũng l&agrave; l&uacute;c m&agrave; nhiều bậc cha hay c&oacute; c&oacute; th&oacute;i quen cho con đi học thử ở rất nhiều lĩnh vực với hy vọng con sẽ ph&aacute;t triển một c&aacute;ch to&agrave;n diện v&agrave; vượt trội hơn. Nhưng l&agrave;m như vậy kh&ocirc;ng những kh&ocirc;ng c&oacute; t&aacute;c dụng m&agrave; c&ograve;n khiến trẻ cảm thấy mệt mỏi v&agrave; căng thẳng.&nbsp;</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Điều đ&oacute; khiến trẻ kh&ocirc;ng ph&aacute;t triển được tự nhi&ecirc;n theo đ&uacute;ng năng lực của trẻ. Như c&aacute;c nh&agrave; khoa học sinh trắc v&acirc;n tay đ&atilde; chia sẻ gi&aacute;o dục đ&uacute;ng thời điểm chứ kh&ocirc;ng phải l&agrave; bắp &eacute;p con học qu&aacute; nhiều thứ từ b&eacute; như vậy. Điều con cần l&agrave; một h&igrave;nh thức học tập vừa sức, vừa học vừa chơi. R&egrave;n luyện cả thể chất lẫn tr&iacute; n&atilde;o.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1"><img src="http://i.imgur.com/MoRBZZ0.jpg" alt="[IMG]" />&nbsp;</div>
+<div data-redactor="1"><em>Gi&aacute;o dục con c&aacute;i theo từng giai đoạn cụ thể nhờ sinh trắc v&acirc;n tay</em></div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Như vậy việc gi&aacute;o dục sớm cho trẻ rất tốt, n&oacute; sẽ gi&uacute;p con bạn th&ocirc;ng minh hơn, ph&aacute;t triển to&agrave;n diện hơn để từ đ&oacute; c&oacute; một tương lai tốt hơn. Đ&acirc;y l&agrave; một phương ph&aacute;p khoa học gi&uacute;p ph&acirc;n t&iacute;ch dấu v&acirc;n tay, t&igrave;m ra điểm mạnh yếu, tiềm năng tr&iacute; tuệ cũng như t&iacute;nh c&aacute;ch của từng người để từ đ&oacute; c&oacute; những phương ph&aacute;p để ph&aacute;t triển trẻ một c&aacute;ch tốt nhất.</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">V&igrave; vậy để được tư vấn về c&aacute;ch ph&aacute;t triển trẻ một c&aacute;ch đ&uacute;ng đắn nhiều bậc phụ huynh đ&atilde; t&igrave;m đến với dịch vụ sinh trắc v&acirc;n tay uy t&iacute;n của cơ sở Sinh trắc v&acirc;n tay Elite Symbol.&nbsp;</div>
+<div data-redactor="1">&nbsp;</div>
+<div data-redactor="1">Rất nhiều bố mẹ băn khoăn v&agrave; lo lắng kh&ocirc;ng biết liệu rằng&nbsp;<a href="http://sinhtracvantay.over-blog.com/sinh-trac-van-tay-la-gi.html"><strong>sinh trac van tay la gi</strong></a>, Sinh trắc v&acirc;n tay cho trẻ c&oacute; thần k&igrave; đến như vậy kh&ocirc;ng, liệu rằng kết quả do m&aacute;y l&agrave;m c&oacute; ch&iacute;nh x&aacute;c hay kh&ocirc;ng. H&atilde;y c&ugrave;ng đến với Sinh trắc học v&acirc;n tay Elite Symbol để c&oacute; thể tiến h&agrave;nh sinh trắc v&acirc;n tay nhanh nhất, ch&iacute;nh x&aacute;c nhất v&agrave; chi ph&iacute; thấp nhất nh&eacute;.&nbsp;</div>
+</div>
